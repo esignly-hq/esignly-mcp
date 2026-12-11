@@ -1,12 +1,12 @@
 {
-  "name": "@esignly/mcp",
+  "name": "@esignly-hq/mcp",
   "version": "1.0.0",
   "description": "Official Model Context Protocol (MCP) client bridge and remote server configuration for eSignly eSignatures & AI Contract Intelligence",
   "license": "MIT",
   "type": "module",
   "mcpName": "io.github.esignly-hq/esignly-mcp",
   "bin": {
-    "esignly-mcp": "./bin/esignly-mcp.mjs"
+    "esignly-mcp": "bin/esignly-mcp.mjs"
   },
   "files": [
     "bin/",
@@ -31,6 +31,6 @@
   "homepage": "https://www.esignly.com/mcp-guide.html",
   "repository": {
     "type": "git",
-    "url": "https://github.com/esignly-hq/esignly-mcp.git"
+    "url": "git+https://github.com/esignly-hq/esignly-mcp.git"
   }
 }
