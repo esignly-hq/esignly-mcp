@@ -1,0 +1,32 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.esignly-hq/esignly-mcp",
+  "title": "eSignly eSignatures & Contract Intelligence",
+  "description": "Connect AI assistants directly to eSignly to check signing requests, send agreements, manage reusable templates, configure webhooks, and analyze contracts.",
+  "websiteUrl": "https://www.esignly.com/mcp-guide.html",
+  "version": "1.0.0",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://acc.esignly.com/mcp"
+    }
+  ],
+  "packages": [
+    {
+      "registryType": "npm",
+      "identifier": "@esignly/mcp",
+      "version": "1.0.0",
+      "transport": {
+        "type": "stdio"
+      },
+      "environmentVariables": [
+        {
+          "name": "ESIGNLY_API_KEY",
+          "description": "Optional eSignly API key from Account > API Dashboard when OAuth 2.1 browser consent is not used.",
+          "isRequired": false,
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}
