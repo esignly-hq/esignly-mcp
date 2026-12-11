@@ -1,4 +1,4 @@
-# `@esignly/mcp` — Official eSignly MCP Connector & Stdio Bridge
+# `@esignly-hq/mcp` — Official eSignly MCP Connector & Stdio Bridge
 
 Connect **Claude, ChatGPT, Cursor, VS Code, Codex, Gemini CLI, and Antigravity** to eSignly's electronic signature & AI Contract Intelligence platform.
 
@@ -35,14 +35,14 @@ For clients using API-key Bearer auth instead of browser OAuth 2.1:
 }
 ```
 
-## Option 2: Stdio Bridge (`npx -y @esignly/mcp`)
+## Option 2: Stdio Bridge (`npx -y @esignly-hq/mcp`)
 
 ```json
 {
   "mcpServers": {
     "esignly": {
       "command": "npx",
-      "args": ["-y", "@esignly/mcp"],
+      "args": ["-y", "@esignly-hq/mcp"],
       "env": {
         "ESIGNLY_API_KEY": "your-esignly-api-key"
       }
