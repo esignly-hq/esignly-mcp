@@ -1,0 +1,20 @@
+{
+  "name": "esignly",
+  "displayName": "eSignly eSignatures & AI Contract Intelligence",
+  "version": "1.0.0",
+  "description": "Connect your AI coding or business assistant to eSignly to manage templates, send documents for signature, track real-time completion, configure webhooks, and run cited AI contract analysis.",
+  "author": "Cyber Infrastructure LLC (eSignly)",
+  "homepage": "https://www.esignly.com/mcp-guide.html",
+  "license": "MIT",
+  "mcpServers": "./mcp.json",
+  "skills": [
+    "./skills/esignly-esignature"
+  ],
+  "keywords": [
+    "esignly",
+    "esignature",
+    "contracts",
+    "ai-contract-review",
+    "mcp"
+  ]
+}
