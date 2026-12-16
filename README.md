@@ -7,7 +7,9 @@
 [![Grok Build](https://img.shields.io/badge/Grok%20Build-Live-111827)](https://grok-build.directory/plugins/esignly-mcp)
 [![n8n Community Node](https://img.shields.io/npm/v/n8n-nodes-esignly?label=n8n-nodes-esignly)](https://www.npmjs.com/package/n8n-nodes-esignly)
 
-Connect **Claude, ChatGPT, Cursor, VS Code, Codex, Gemini CLI, Antigravity, and n8n** to eSignly's electronic signature, reusable template, and AI Contract Intelligence (`gpt-6-luna`) platform.
+Connect **ChatGPT, Claude, Cursor, VS Code, Codex, Gemini CLI, Antigravity, and n8n** to the official **eSignly eSignature MCP server** for electronic signatures, reusable templates, **eSignly eSignature automation in n8n**, and AI Contract Intelligence.
+
+> **Choosing a setup?** Compare OAuth 2.1 Remote MCP, local stdio, and the Official n8n Verified Node side-by-side: **[eSignature MCP Server Setup Comparison (ChatGPT vs Claude vs Cursor vs VS Code vs n8n)](https://www.esignly.com/mcp-setup-comparison.html)**
 
 ### One-Click Install
 
