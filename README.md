@@ -89,3 +89,10 @@ url = "https://acc.esignly.com/mcp"
 - Never share raw eSignly passwords or private signing links in prompts.
 - Every tool call enforces the connected account's plan entitlements, role permissions, fair-use/prepaid credits, and Legal Center approvals.
 - Support: `help@esignly.com` Â· Privacy Policy: https://www.esignly.com/privacy-policy.html
+
+
+## Direct Workspace & Plan Upgrade Links
+- **Generate API Keys (for local stdio):** https://acc.esignly.com/?pane=api-settings&ref=esignly_mcp
+- **Upgrade Plan / Increase Monthly Credits:** https://acc.esignly.com/?pane=pricing&ref=esignly_mcp
+- **Prepaid Credits & Auto Top-Up:** https://acc.esignly.com/?pane=transactions&ref=esignly_mcp
+- **Enable AI Contract Intelligence:** https://acc.esignly.com/?pane=contract-intelligence&ref=esignly_mcp
