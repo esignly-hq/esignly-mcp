@@ -6,6 +6,8 @@
 [![mcp.so](https://img.shields.io/badge/mcp.so-59%20Tools%20Verified-16a34a)](https://mcp.so/servers/esignly)
 [![Grok Build](https://img.shields.io/badge/Grok%20Build-Live-111827)](https://grok-build.directory/plugins/esignly-mcp)
 [![n8n Community Node](https://img.shields.io/npm/v/n8n-nodes-esignly?label=n8n-nodes-esignly)](https://www.npmjs.com/package/n8n-nodes-esignly)
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-esignly-hq-esignly-mcp-ae31c821/badge.svg)](https://www.tensorblock.co/mcp/servers/github-esignly-hq-esignly-mcp-ae31c821)
+
 
 Connect **ChatGPT, Claude, Cursor, VS Code, Codex, Gemini CLI, Antigravity, and n8n** to the official **eSignly eSignature MCP server** for electronic signatures, reusable templates, **eSignly eSignature automation in n8n**, and AI Contract Intelligence.
 
