@@ -1,10 +1,11 @@
-# `@esignly-hq/mcp` â€” Official eSignly MCP Connector & Stdio Bridge
+# `@esignly-hq/mcp` — Official eSignly MCP Connector & Stdio Bridge
 
 [![npm version](https://img.shields.io/npm/v/@esignly-hq/mcp?label=npm%20%40esignly-hq%2Fmcp)](https://www.npmjs.com/package/@esignly-hq/mcp)
 [![MCP Registry](https://img.shields.io/badge/MCP%20Registry-io.github.esignly--hq%2Fesignly--mcp-0369a1)](https://registry.modelcontextprotocol.io/v0.1/servers?search=esignly)
 [![Glama](https://img.shields.io/badge/Glama-Listed-0f172a)](https://glama.ai/mcp/connectors/com.esignly.acc/e-signly)
 [![mcp.so](https://img.shields.io/badge/mcp.so-59%20Tools%20Verified-16a34a)](https://mcp.so/servers/esignly)
 [![Grok Build](https://img.shields.io/badge/Grok%20Build-Live-111827)](https://grok-build.directory/plugins/esignly-mcp)
+[![mcpservers.org](https://img.shields.io/badge/mcpservers.org-Listed-2563eb)](https://mcpservers.org/servers/esignly-hq/esignly-mcp)
 [![n8n Community Node](https://img.shields.io/npm/v/n8n-nodes-esignly?label=n8n-nodes-esignly)](https://www.npmjs.com/package/n8n-nodes-esignly)
 [![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-esignly-hq-esignly-mcp-ae31c821/badge.svg)](https://www.tensorblock.co/mcp/servers/github-esignly-hq-esignly-mcp-ae31c821)
 
@@ -30,7 +31,7 @@ Connect **ChatGPT, Claude, Cursor, VS Code, Codex, Gemini CLI, Antigravity, and 
 
 ---
 
-## Option 1: Direct Remote MCP (Zero Install â€” Claude, ChatGPT, Cursor, VS Code)
+## Option 1: Direct Remote MCP (Zero Install — Claude, ChatGPT, Cursor, VS Code)
 
 ```json
 {
@@ -84,13 +85,13 @@ url = "https://acc.esignly.com/mcp"
 
 ## Ecosystem Integrations
 - **Official MCP Registry:** `io.github.esignly-hq/esignly-mcp`
-- **n8n Workflow Automation & AI Agent Tool:** `n8n-nodes-esignly` (`npm` â€” supports `usableAsTool: true`)
-- **Guides & Docs:** [MCP Guide](https://www.esignly.com/mcp-guide.html) Â· [n8n Integration](https://www.esignly.com/integration-n8n.html) Â· [REST API Docs](https://www.esignly.com/api-docs.html)
+- **n8n Workflow Automation & AI Agent Tool:** `n8n-nodes-esignly` (`npm` — supports `usableAsTool: true`)
+- **Guides & Docs:** [MCP Guide](https://www.esignly.com/mcp-guide.html) · [n8n Integration](https://www.esignly.com/integration-n8n.html) · [REST API Docs](https://www.esignly.com/api-docs.html)
 
 ## Security & Privacy
 - Never share raw eSignly passwords or private signing links in prompts.
 - Every tool call enforces the connected account's plan entitlements, role permissions, fair-use/prepaid credits, and Legal Center approvals.
-- Support: `help@esignly.com` Â· Privacy Policy: https://www.esignly.com/privacy-policy.html
+- Support: `help@esignly.com` · Privacy Policy: https://www.esignly.com/privacy-policy.html
 
 
 ## Direct Workspace & Plan Upgrade Links
